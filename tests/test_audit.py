@@ -5,7 +5,7 @@ import sqlite3
 import pytest
 
 from conftest import C8, TECH
-from fieldticket.audit import GENESIS_HASH, AuditLog
+from fieldticket.audit import GENESIS_HASH, AuditLog, _canonical, _event_hash, _sha256
 
 
 @pytest.fixture
@@ -59,8 +59,16 @@ def test_T19_rewritten_event_with_recomputed_hash_breaks_next_link(conn, log):
     """Even if the attacker recomputes the hash of the edited event, the next event's
     prev_hash still points at the original, so the chain breaks there."""
     _drop_protection(conn)
-    conn.execute("UPDATE audit_events SET hash = 'f' || substr(hash, 2) WHERE seq = 2")
+    # The attacker edits event 2 and correctly recomputes its payload hash and event hash,
+    # so event 2 on its own looks valid.
+    row = dict(conn.execute("SELECT * FROM audit_events WHERE seq = 2").fetchone())
+    row["payload"] = _canonical({"n": 999})
+    row["payload_hash"] = _sha256(row["payload"])
+    row["hash"] = _event_hash(row)
+    conn.execute("UPDATE audit_events SET payload = ?, payload_hash = ?, hash = ? WHERE seq = 2",
+                 (row["payload"], row["payload_hash"], row["hash"]))
     problems = log.verify()
+    assert not any("seq=2" in p for p in problems)
     assert any("seq=3" in p and "prev_hash" in p for p in problems)
 
 
