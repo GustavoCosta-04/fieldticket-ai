@@ -146,7 +146,7 @@ python scripts/evaluate_extraction.py --extractor claude      # real model, 20 A
 
 | Evidence | Where |
 |---|---|
-| Gate tests: no transition outside the model (342 status pairs × 5 actors), roles, approvals | `tests/test_workflow_gates.py`, `tests/test_identity.py` |
+| Gate tests: no transition outside the model (337 status pairs × 5 actors), roles, approvals | `tests/test_workflow_gates.py`, `tests/test_identity.py` |
 | Business rules cannot be bypassed by calling the state machine directly | `tests/test_rules_cannot_be_bypassed.py` |
 | Pipeline tests named by design test ID (T-01 … T-18) | `tests/test_pipeline.py` |
 | Model output validation (PR-03) | `tests/test_extraction_validation.py` |

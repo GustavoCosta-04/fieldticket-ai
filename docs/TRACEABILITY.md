@@ -27,7 +27,7 @@ Requirement IDs are from the Solution Design Report (Assignments 1 and 2). Statu
 | ID | Requirement (short) | How it is addressed | Evidence | Status |
 |---|---|---|---|---|
 | NFR-01 | TLS, AES-256 at rest | Not in the prototype (local only) | – | Not built |
-| NFR-02 | RBAC, 4 roles | C15 permission matrix checked on every action | `test_identity.py` (65 role×action pairs), `test_web.py` | Done (demo login, see limits) |
+| NFR-02 | RBAC, 4 roles | C15 permission matrix checked on every action | `test_identity.py` (70 role×action pairs), `test_web.py` | Done (demo login, see limits) |
 | NFR-03 | SOC 2 for hosting / AI provider | Document review, not code | – | Not testable in prototype |
 | NFR-04 | Retention periods | – | – | Not built |
 | NFR-05 | Every AI field links to its source | `source_doc_id` + `region`, shown as boxes on the image | `test_T02_*`, screenshot 02 | Done (retrieval timing not measured) |
