@@ -58,8 +58,10 @@ skeleton.
 - `python -m fieldticket.demo` shows the blocked and allowed actions and detects a tampered
   audit entry.
 
-**Developer review:** _[Gustavo: add what you read, what you changed, and anything you
-disagree with before committing.]_
+**Developer review (Gustavo):** I chose to start with the controls instead of the AI, because
+my Assignment 2 design says the review gates and audit log come first (§8.1). Phase 0 follows
+the design's state model (§7.3), and the exit criteria from §8.2 are covered by tests. I accepted the choice to put the code in its own folder, so my course files and
+assignment PDFs are not published with it. I paused the project after this phase.
 
 ---
 
@@ -129,5 +131,23 @@ the tests, an extraction evaluation script, a scripted UI walkthrough, and the d
 - Not verified: real Claude extraction accuracy (needs an API key; the evaluation script is
   ready), and anything in the "Not built" rows of `docs/TRACEABILITY.md`.
 
-**Developer review:** _[Gustavo: add what you read, what you changed, and anything you
-disagree with.]_
+**Developer review (Gustavo):** The scope and the main decisions were mine:
+
+- Build both a real Claude extractor and an offline simulated mode, so the project can be
+  demonstrated and tested without paying for API calls.
+- Use synthetic data only. I did not want real client tickets in a public repository.
+- Deliver the report as an editable Word document plus a PDF, so I can edit it in my own words.
+- Publish the repository publicly on my GitHub account, and record a captioned demo video.
+
+I agree with the design changes in the table above. The most important one is moving the business
+rules onto the state-machine edges. A test showed that the first version let a coordinator skip
+the Operations Manager on a warranty, which is exactly the kind of gap my requirements (NFR-11,
+NFR-12) were written to prevent. I also agree with how the report presents the extraction
+results: the simulated outputs show that the pipeline works, not how accurate Claude is, and the
+report does not claim more than that.
+
+What I would still do before using this outside the course:
+
+- Run the real Claude evaluation.
+- Test it on real, authorized tickets from the contractor I interviewed.
+- Replace the demo login with real authentication.

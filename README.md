@@ -11,7 +11,7 @@ nothing is billed, credited, or sent to a client without a named, logged human a
 
 | | |
 |---|---|
-| **Demo video** | [Watch the 3-minute demo](https://github.com/GustavoCosta-04/fieldticket-ai/blob/main/docs/demo/fieldticket-demo.mp4) (normal path + exception paths, with captions) |
+| **Demo video** | [Watch the 3-minute demo](https://cdn.jsdelivr.net/gh/GustavoCosta-04/fieldticket-ai@main/docs/demo/fieldticket-demo.mp4) (plays in the browser; normal path + exception paths, with captions). File: [`docs/demo/fieldticket-demo.mp4`](docs/demo/fieldticket-demo.mp4) |
 | **Status** | Prototype complete (Phases 0–6 of the design). 550 automated tests and 16 UI walkthrough checks pass. |
 | **Data** | Synthetic only: 20 generated tickets, a 24-part catalog, a 16-unit warranty registry. No real client data. |
 | **AI** | Claude (`claude-opus-5-5`) vision with JSON-schema output, or an offline *simulated* mode for demos and tests. |
