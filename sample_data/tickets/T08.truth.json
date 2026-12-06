@@ -1,0 +1,25 @@
+{
+  "ticket": "T08",
+  "scenario": "no_signature",
+  "fields": {
+    "client_name": "Bayview Office Park",
+    "site_address": "1200 Harbor Blvd, Suite 100, Bayview FL",
+    "service_date": "2026-10-25",
+    "technician_name": "M. Alvarez",
+    "labor_hours": "1",
+    "equipment_make": "Lennox",
+    "equipment_model": "KGA060S4",
+    "equipment_serial": "5619G11205",
+    "work_performed": "Replaced failed run capacitor, checked amp draw",
+    "refrigerant_work": "yes",
+    "client_signature": "no",
+    "refrigerant_type": "R-410A",
+    "refrigerant_qty_lb": "1.5",
+    "part_1_number": "CAP-3055",
+    "part_1_qty": "1",
+    "part_2_number": "FDR-083",
+    "part_2_qty": "2",
+    "part_3_number": "BRG-6203",
+    "part_3_qty": "1"
+  }
+}

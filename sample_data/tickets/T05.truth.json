@@ -1,0 +1,23 @@
+{
+  "ticket": "T05",
+  "scenario": "unknown_part",
+  "fields": {
+    "client_name": "Marina Grill & Bar",
+    "site_address": "9 Marina Dr, Pompano Beach FL",
+    "service_date": "2026-10-16",
+    "technician_name": "J. Okafor",
+    "labor_hours": "1.5",
+    "equipment_make": "York",
+    "equipment_model": "ZJ120C00",
+    "equipment_serial": "N2F7719054",
+    "work_performed": "Unit tripping breaker, replaced contactor",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "RLY-24V",
+    "part_1_qty": "1",
+    "part_2_number": "SNS-DAT",
+    "part_2_qty": "1",
+    "part_3_number": "VLV-SCH-14",
+    "part_3_qty": "2"
+  }
+}

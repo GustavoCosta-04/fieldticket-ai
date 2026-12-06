@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}FieldTicket AI{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/">FieldTicket <span>AI</span></a>
+  {% if actor %}
+  <nav>
+    <a href="/">Work queue</a>
+    {% if actor.role == Role.TECHNICIAN %}<a href="/submit">Submit ticket</a>{% endif %}
+    {% if actor.role == Role.OPERATIONS_MANAGER %}<a href="/admin">Settings &amp; audit</a>{% endif %}
+  </nav>
+  <div class="who">
+    <span class="role-chip role-{{ actor.role.value }}">{{ ROLE_LABELS[actor.role] }}</span>
+    {{ user_name }}
+    <form method="post" action="/logout" class="inline"><button class="link">Switch user</button></form>
+  </div>
+  {% endif %}
+</header>
+<div class="banner">Course prototype &middot; synthetic data only &middot; extractor: <b>{{ extractor_name }}</b>{% if extractor_name == 'simulated' %} (recorded outputs, not a live AI call){% endif %}</div>
+<main>
+  {% if msg %}<div class="flash ok">{{ msg }}</div>{% endif %}
+  {% if err %}<div class="flash err">{{ err }}{% if problems %}<ul>{% for p in problems %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}</div>{% endif %}
+  {% block content %}{% endblock %}
+</main>
+</body>
+</html>

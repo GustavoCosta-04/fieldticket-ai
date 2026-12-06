@@ -1,0 +1,238 @@
+{% extends "base.html" %}
+{% set c = v.case %}{% set st = v.status.value %}{% set r = actor.role %}
+{% block title %}{{ c.work_order_no }} - FieldTicket AI{% endblock %}
+{% block content %}
+<section class="card head">
+  <div>
+    <h1>{{ c.work_order_no }} <span class="status s-{{ st }}">{{ STATUS_LABELS.get(st, st) }}</span></h1>
+    <p class="muted mono">{{ c.case_id }} &middot; submitted by {{ c.technician_id }} &middot; version {{ c.version }}</p>
+  </div>
+  {% if r == Role.OPERATIONS_MANAGER %}<a class="btn" href="/cases/{{ c.case_id }}/audit.json">Export audit trail</a>{% endif %}
+</section>
+
+{% set stages = [
+  ('Intake', ['SUBMITTED','EXTRACTING','AI_DRAFTED','EXTRACTION_FAILED']),
+  ('Coordinator review', ['AWAITING_COORDINATOR_REVIEW','PENDING_CLARIFICATION','COORDINATOR_REVIEWED','HELD_REFRIGERANT_DATA','DISPUTED']),
+  ('Parts & warranty', ['RECONCILING','AWAITING_PARTS_DISPOSITION','WARRANTY_PENDING_OM']),
+  ('Invoice', ['READY_TO_DRAFT','INVOICE_DRAFTED','EXCEPTION_HELD','AWAITING_INVOICE_APPROVAL','APPROVED_FOR_RELEASE']),
+  ('Sent', ['SENT_TO_CLIENT']), ('Paid', ['PAID_CLOSED'])] %}
+{% set ns = namespace(found=false) %}
+<ol class="stages">
+{% for name, sts in stages %}
+  {% if st in sts %}{% set ns.found = true %}<li class="now">{{ name }}</li>
+  {% elif not ns.found %}<li class="done">{{ name }}</li>
+  {% else %}<li>{{ name }}</li>{% endif %}
+{% endfor %}
+</ol>
+
+{# ---------------- what happens next, for this role ---------------- #}
+<section class="card action">
+{% if st == 'AWAITING_COORDINATOR_REVIEW' and r == Role.COORDINATOR %}
+  <h2>Review the extracted ticket</h2>
+  <p>Compare each field with the image. Fields below <b>{{ v.threshold }}%</b> confidence or marked unreadable are flagged and need their own decision.</p>
+  <div class="row">
+    <form method="post" action="/cases/{{ c.case_id }}/accept-confident"><button class="btn">Accept all unflagged fields</button></form>
+    <form method="post" action="/cases/{{ c.case_id }}/mark-reviewed"><button class="btn primary">Mark ticket reviewed</button></form>
+  </div>
+  {% if v.blocking %}<details class="small"><summary>{{ v.blocking|length }} item(s) before this ticket can be marked reviewed</summary><ul>{% for p in v.blocking %}<li>{{ p }}</li>{% endfor %}</ul></details>{% endif %}
+  <form method="post" action="/cases/{{ c.case_id }}/clarify" class="row">
+    <input name="note" placeholder="What should the technician clarify or re-photograph?" class="grow">
+    <button class="btn">Send back to technician</button>
+  </form>
+{% elif st == 'PENDING_CLARIFICATION' and r == Role.TECHNICIAN %}
+  <h2>The coordinator needs a clarification</h2>
+  {% for e in v.events|reverse %}{% if e.payload.to == 'PENDING_CLARIFICATION' %}<p class="quote">{{ e.payload.reason }}</p>{% break %}{% endif %}{% endfor %}
+  <form method="post" action="/cases/{{ c.case_id }}/reply" enctype="multipart/form-data" class="stack">
+    <label>Your answer <input name="note"></label>
+    <label>New photo (optional) <input type="file" name="photo" accept="image/png,image/jpeg"></label>
+    <button class="btn primary">Send reply</button>
+  </form>
+{% elif st == 'HELD_REFRIGERANT_DATA' and r in (Role.TECHNICIAN, Role.COORDINATOR) %}
+  <h2>Held: refrigerant record incomplete (EPA Section 608)</h2>
+  <p>Refrigerant work is marked on this ticket, but <b>{{ v.refrigerant_missing|join(', ') }}</b> is missing. The case cannot continue until a person enters it.</p>
+  <form method="post" action="/cases/{{ c.case_id }}/refrigerant" class="row">
+    <input name="refrigerant_type" placeholder="Type, e.g. R-410A" value="{{ fields.refrigerant_type.value if fields.refrigerant_type else '' }}">
+    <input name="qty_lb" placeholder="Pounds added or recovered">
+    <button class="btn primary">Confirm refrigerant data</button>
+  </form>
+{% elif st == 'AWAITING_PARTS_DISPOSITION' and r == Role.COORDINATOR %}
+  <h2>Parts and warranty check</h2>
+  <p>Decide each finding below, then finish. A warranty match always goes to the Operations Manager.</p>
+  <form method="post" action="/cases/{{ c.case_id }}/finish-disposition"><button class="btn primary">Finish check</button></form>
+{% elif st == 'WARRANTY_PENDING_OM' and r == Role.OPERATIONS_MANAGER %}
+  <h2>Warranty decision</h2>
+  {% for f in v.findings if f.kind == 'warranty_candidate' and f.state == 'open' %}
+  <p><b>{{ f.details.make }} {{ f.details.model }}</b>, serial <span class="mono">{{ f.details.serial }}</span>.
+  Warranty window {{ f.details.warranty_start }} to {{ f.details.warranty_end }}; service date {{ f.details.service_date }}.
+  Coverage: {{ f.details.coverage }}. Source: <span class="mono">{{ f.reference_ref }}</span></p>
+  {% endfor %}
+  <form method="post" action="/cases/{{ c.case_id }}/warranty" class="row">
+    <input name="note" placeholder="Note (optional)" class="grow">
+    <button class="btn primary" name="decision" value="approve">Approve warranty credit</button>
+    <button class="btn danger" name="decision" value="deny">Deny</button>
+  </form>
+{% elif st == 'EXCEPTION_HELD' and r == Role.OPERATIONS_MANAGER %}
+  <h2>Invoice exception</h2>
+  <p>Flags: {% for fl in v.invoice.exception_flags %}<span class="tag warn">{{ fl }}</span> {% endfor %}</p>
+  <form method="post" action="/cases/{{ c.case_id }}/approve-exception" class="row">
+    <input name="note" placeholder="Why is this acceptable?" class="grow">
+    <button class="btn primary">Approve and release invoice</button>
+  </form>
+{% elif st == 'AWAITING_INVOICE_APPROVAL' and r in (Role.COORDINATOR, Role.OPERATIONS_MANAGER) %}
+  <h2>Approve the invoice</h2>
+  <p>Nothing is sent to the client without this approval. Approving issues a single-use release token and posts the invoice to the (mock) ERP.</p>
+  <form method="post" action="/cases/{{ c.case_id }}/approve-invoice"><button class="btn primary">Approve and send {{ money(v.invoice.total_cents) }}</button></form>
+{% elif st == 'SENT_TO_CLIENT' and r == Role.CLIENT_AP_VIEWER %}
+  <h2>Invoice received</h2>
+  <form method="post" action="/cases/{{ c.case_id }}/dispute" class="row">
+    <input name="note" placeholder="Something wrong? Describe the line you dispute" class="grow">
+    <button class="btn danger">Dispute invoice</button>
+  </form>
+{% elif st == 'SENT_TO_CLIENT' and r in (Role.COORDINATOR, Role.OPERATIONS_MANAGER) %}
+  <h2>Sent to client</h2>
+  <form method="post" action="/cases/{{ c.case_id }}/simulate-payment"><button class="btn">Simulate client payment (mock ERP event)</button></form>
+{% else %}
+  <h2>{{ STATUS_LABELS.get(st, st) }}</h2>
+  <p class="muted">No action for {{ ROLE_LABELS[r] }} at this step.</p>
+{% endif %}
+</section>
+
+{% set editable = (st == 'AWAITING_COORDINATOR_REVIEW' and r == Role.COORDINATOR) %}
+{% if r != Role.CLIENT_AP_VIEWER %}
+<section class="split" id="review">
+  <div class="card docs">
+    <h2>Source images</h2>
+    {% for d in v.documents %}
+    <figure class="docfig">
+      <div class="imgwrap">
+        <img src="/docs/{{ d.doc_id }}" alt="{{ d.type }} image">
+        {% for f in v.fields if f.source_doc_id == d.doc_id and f.region %}
+        <div class="box {{ 'flag' if f.needs_attention(v.threshold) else '' }}" data-field="{{ f.field_name }}"
+             style="left:{{ (f.region[0]*100)|round(2) }}%;top:{{ (f.region[1]*100)|round(2) }}%;width:{{ ((f.region[2]-f.region[0])*100)|round(2) }}%;height:{{ ((f.region[3]-f.region[1])*100)|round(2) }}%"></div>
+        {% endfor %}
+      </div>
+      <figcaption>{{ d.type }} &middot; <span class="mono">{{ d.doc_id }}</span> &middot; sha256 {{ d.sha256[:12] }}&hellip;</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+
+  <div class="card">
+    <h2>Extracted fields</h2>
+    {% if not v.fields %}<p class="flash err">No AI draft for this ticket (extraction failed or was unavailable). Enter the fields by hand from the image.</p>{% endif %}
+    <table class="grid fields">
+      <thead><tr><th>Field</th><th>AI read</th><th>Conf.</th><th>Current value</th>{% if editable %}<th>Decision</th>{% endif %}</tr></thead>
+      <tbody>
+      {% for name, label in ALL_FIELDS %}
+        {% set f = fields.get(name) %}
+        {% if f or (name in REQUIRED) or (editable and not name.startswith('part_')) %}
+        <tr data-field="{{ name }}" class="{{ 'flagrow' if f and f.needs_attention(v.threshold) else '' }}">
+          <td>{{ label }}{% if name in REQUIRED %} <span class="req">*</span>{% endif %}</td>
+          <td>{% if f and f.origin == 'ai' %}{% if f.state == 'unreadable' or (f.ai_value is none) %}<span class="tag warn">unreadable</span>{% else %}{{ f.ai_value }}{% endif %}{% elif f %}<span class="muted">manual</span>{% else %}<span class="muted">not found</span>{% endif %}</td>
+          <td>{% if f and f.origin == 'ai' %}<span class="conf {{ 'low' if f.ai_confidence < v.threshold else '' }}">{{ f.ai_confidence }}%</span>{% endif %}</td>
+          <td>{% if f %}<span class="state st-{{ f.state }}">{{ f.state }}</span> {{ f.value or '' }}{% endif %}</td>
+          {% if editable %}
+          <td class="actions">
+            {% if f and f.state in ('candidate','validated') and f.value %}
+            <form method="post" action="/cases/{{ c.case_id }}/review"><input type="hidden" name="field_name" value="{{ name }}"><button class="btn tiny" name="action" value="accept">Accept</button></form>
+            {% endif %}
+            <form method="post" action="/cases/{{ c.case_id }}/review" class="inline-edit"><input type="hidden" name="field_name" value="{{ name }}"><input name="new_value" placeholder="correct value" size="12"><button class="btn tiny" name="action" value="correct">Set</button></form>
+            {% if f and f.state != 'rejected' %}
+            <form method="post" action="/cases/{{ c.case_id }}/review"><input type="hidden" name="field_name" value="{{ name }}"><button class="btn tiny ghost" name="action" value="reject">Reject</button></form>
+            {% endif %}
+          </td>
+          {% endif %}
+        </tr>
+        {% endif %}
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="muted small">Hover a row to see where the value came from on the image. Red boxes are flagged fields. * required before review can finish.</p>
+  </div>
+</section>
+{% endif %}
+
+{% if v.findings %}
+<section class="card" id="findings">
+  <h2>Parts and warranty findings</h2>
+  <table class="grid">
+    <thead><tr><th>Finding</th><th>Details</th><th>Source</th><th>Decision</th></tr></thead>
+    <tbody>
+    {% for f in v.findings %}
+    <tr>
+      <td><span class="tag {{ 'warn' if f.kind in ('part_unmatched','warranty_needs_data') else ('good' if f.kind in ('part_match','warranty_candidate') else '') }}">{{ f.kind.replace('_',' ') }}</span><br><span class="muted small">{{ f.reason_code }}</span></td>
+      <td>
+        {% if f.kind.startswith('part') %}{{ f.details.part_number }} {{ f.details.description or '' }} &middot; qty {{ (f.qty if f.qty is not none else f.details.qty)|num if (f.qty is not none or f.details.qty is not none) else '?' }} &middot; {{ money(f.unit_price_cents) }}
+        {% else %}{{ f.details.model }} / <span class="mono">{{ f.details.serial }}</span>{% if f.details.warranty_end %} &middot; window to {{ f.details.warranty_end }}{% endif %}{% endif %}
+      </td>
+      <td class="mono small">{{ f.reference_ref or '-' }}</td>
+      <td>
+        {% if f.state == 'open' and f.kind != 'warranty_candidate' and st == 'AWAITING_PARTS_DISPOSITION' and r == Role.COORDINATOR %}
+        <form method="post" action="/cases/{{ c.case_id }}/findings/{{ f.finding_id }}" class="row small">
+          {% if f.kind.startswith('part') %}
+            <input name="qty" size="3" placeholder="qty" value="{{ f.qty|num if f.qty is not none else '' }}">
+            {% if f.unit_price_cents is none %}<input name="unit_price" size="6" placeholder="$ price">{% endif %}
+            <button class="btn tiny" name="disposition" value="bill">Bill</button>
+            <input name="note" size="12" placeholder="reason to exclude">
+            <button class="btn tiny ghost" name="disposition" value="exclude">Exclude</button>
+          {% else %}
+            <input name="note" size="18" placeholder="what did you check?">
+            <button class="btn tiny" name="disposition" value="confirm_no_warranty">No warranty claim</button>
+          {% endif %}
+        </form>
+        {% elif f.kind == 'warranty_candidate' and f.state == 'open' %}<span class="muted">Operations Manager decides</span>
+        {% else %}{{ f.disposition or '' }}{% if f.disposition_note %}<span class="muted"> - {{ f.disposition_note }}</span>{% endif %}{% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+
+{% if v.invoice %}
+<section class="card" id="invoice">
+  <h2>Invoice <span class="mono small muted">{{ v.invoice.invoice_id }} &middot; {{ v.invoice.state }}</span></h2>
+  <table class="grid invoice">
+    <thead><tr><th>#</th><th>Line</th><th class="num">Qty</th><th class="num">Unit</th><th class="num">Amount</th><th>Comes from</th></tr></thead>
+    <tbody>
+    {% for l in v.invoice.lines %}
+      <tr><td>{{ l.line_no }}</td><td>{{ l.description }}</td><td class="num">{{ l.qty|num }}</td><td class="num">{{ money(l.unit_price_cents) }}</td><td class="num">{{ money(l.amount_cents) }}</td><td class="mono small">{{ l.origin_ref }}</td></tr>
+    {% endfor %}
+    </tbody>
+    <tfoot>
+      <tr><td></td><td colspan="3">Sales tax on parts</td><td class="num">{{ money(v.invoice.tax_cents) }}</td><td></td></tr>
+      <tr class="total"><td></td><td colspan="3">Total</td><td class="num">{{ money(v.invoice.total_cents) }}</td><td></td></tr>
+    </tfoot>
+  </table>
+  {% if v.invoice.exception_flags %}<p>Exception flags: {% for fl in v.invoice.exception_flags %}<span class="tag warn">{{ fl }}</span> {% endfor %}</p>{% endif %}
+</section>
+{% endif %}
+
+{% if r != Role.CLIENT_AP_VIEWER %}
+<section class="card" id="audit">
+  <h2>Audit trail <span class="muted small">(hash-chained; newest last)</span></h2>
+  <ol class="timeline">
+  {% for e in v.events %}
+    <li class="ev-{{ e.type }}">
+      <span class="when mono">{{ e.timestamp[11:19] }}</span>
+      <span class="who">{{ e.actor_id }}</span>
+      {% if e.type == 'transition' %}<b>{{ e.payload['from'] }} &rarr; {{ e.payload['to'] }}</b>{% if e.payload.reason %} <span class="muted">&middot; {{ e.payload.reason }}</span>{% endif %}{% if e.payload.approval_id %} <span class="tag">approval {{ e.payload.approval_id }}</span>{% endif %}
+      {% elif e.type == 'action_rejected' %}<b class="bad">rejected:</b> {{ e.payload.attempted }} <span class="muted">&middot; {{ e.payload.reason }}</span>
+      {% elif e.type == 'ai_extraction_output' %}<b>AI output stored</b> <span class="muted">&middot; {{ e.payload.fields|length }} fields, {{ e.payload.flagged }} flagged, {{ e.payload.extractor_version }}, prompt {{ e.payload.prompt_version }}</span>
+      {% elif e.type == 'field_reviewed' %}{{ e.payload.action }} <b>{{ e.payload.field }}</b>{% if e.payload.new_value %} = {{ e.payload.new_value }}{% endif %}{% if e.payload.reason %} <span class="muted">&middot; {{ e.payload.reason }}</span>{% endif %}
+      {% else %}<b>{{ e.type.replace('_',' ') }}</b> <span class="muted small">{{ e.payload|tojson|truncate(140) }}</span>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+{% endif %}
+
+<script>
+// Hover a field row to highlight where it came from on the source image.
+document.querySelectorAll('tr[data-field]').forEach(function (row) {
+  var boxes = document.querySelectorAll('.box[data-field="' + row.dataset.field + '"]');
+  row.addEventListener('mouseenter', function () { boxes.forEach(function (b) { b.classList.add('hl'); }); });
+  row.addEventListener('mouseleave', function () { boxes.forEach(function (b) { b.classList.remove('hl'); }); });
+});
+</script>
+{% endblock %}

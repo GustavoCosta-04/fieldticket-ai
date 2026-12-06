@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>Waiting for you <span class="count">{{ queue|length }}</span></h1>
+  {% if queue %}
+  <table class="grid">
+    <thead><tr><th>Work order</th><th>Case</th><th>Status</th><th>Last change</th><th></th></tr></thead>
+    <tbody>
+    {% for c in queue %}
+    <tr>
+      <td>{{ c.work_order_no }}</td><td class="mono">{{ c.case_id }}</td>
+      <td><span class="status s-{{ c.status }}">{{ STATUS_LABELS.get(c.status, c.status) }}</span></td>
+      <td class="muted">{{ c.updated_at[:16].replace('T', ' ') }} UTC</td>
+      <td><a class="btn small" href="/cases/{{ c.case_id }}">Open</a></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="muted">Nothing is waiting for {{ ROLE_LABELS[actor.role] }}.
+  {% if actor.role == Role.TECHNICIAN %}<a href="/submit">Submit a ticket</a>.{% endif %}</p>
+  {% endif %}
+</section>
+
+<section class="card">
+  <h2>All cases you can see</h2>
+  {% if cases %}
+  <table class="grid">
+    <thead><tr><th>Work order</th><th>Case</th><th>Technician</th><th>Status</th><th>Created</th></tr></thead>
+    <tbody>
+    {% for c in cases %}
+    <tr>
+      <td><a href="/cases/{{ c.case_id }}">{{ c.work_order_no }}</a></td><td class="mono">{{ c.case_id }}</td>
+      <td>{{ c.technician_id }}</td>
+      <td><span class="status s-{{ c.status }}">{{ STATUS_LABELS.get(c.status, c.status) }}</span></td>
+      <td class="muted">{{ c.created_at[:16].replace('T', ' ') }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}<p class="muted">No cases yet.</p>{% endif %}
+</section>
+{% endblock %}

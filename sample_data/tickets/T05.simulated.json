@@ -1,0 +1,232 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T05",
+  "scenario": "unknown_part",
+  "image_sha256": "f7b60347660ddb1b266d8996711b4921cae7aaf1724ba6a57d06b4fd0f011e39",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Marina Grill & Bar",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.121,
+          0.1012,
+          0.3742,
+          0.1236
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "9 Marina Dr, Pompano Beach FL",
+        "confidence": 82,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1032,
+          0.1442,
+          0.5476,
+          0.1661
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-10-16",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1121,
+          0.1885,
+          0.2847,
+          0.2079
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "J. Okafor",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6354,
+          0.1842,
+          0.7661,
+          0.2055
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "1.5",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1823,
+          0.2309,
+          0.2218,
+          0.2491
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "York",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1194,
+          0.2861,
+          0.1782,
+          0.3048
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "ZJ120C00",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4185,
+          0.283,
+          0.5669,
+          0.3018
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "N2F7719054",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7153,
+          0.2867,
+          0.9113,
+          0.3067
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Unit tripping breaker, replaced contactor",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2218,
+          0.337,
+          0.7831,
+          0.3642
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "no",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7944,
+          0.4636,
+          0.8492,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "RLY-24V",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0573,
+          0.4539,
+          0.1911,
+          0.4739
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "1",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4589,
+          0.46,
+          0.4734,
+          0.4776
+        ]
+      },
+      {
+        "field_name": "part_2_number",
+        "value": "SNS-DAT",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0669,
+          0.4939,
+          0.2016,
+          0.5145
+        ]
+      },
+      {
+        "field_name": "part_2_qty",
+        "value": "1",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4573,
+          0.497,
+          0.4718,
+          0.5145
+        ]
+      },
+      {
+        "field_name": "part_3_number",
+        "value": "VLV-SCH-14",
+        "confidence": 77,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0685,
+          0.5285,
+          0.2395,
+          0.5527
+        ]
+      },
+      {
+        "field_name": "part_3_qty",
+        "value": "2",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4532,
+          0.5333,
+          0.4758,
+          0.5509
+        ]
+      }
+    ]
+  }
+}

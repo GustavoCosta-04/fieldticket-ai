@@ -1,0 +1,232 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T02",
+  "scenario": "warranty_in_window",
+  "image_sha256": "d317c1496a008a9878100233b4a2efd510bdb964e807f4782d5e4f0600634362",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Sunrise Dental Group",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1185,
+          0.103,
+          0.4113,
+          0.1255
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "415 E Sunrise Ave, Boca Raton FL",
+        "confidence": 81,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1089,
+          0.1418,
+          0.5806,
+          0.163
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-10-07",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1089,
+          0.1903,
+          0.2855,
+          0.2097
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "R. Chen",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6314,
+          0.1885,
+          0.7395,
+          0.2079
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "1.5",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1774,
+          0.2309,
+          0.2169,
+          0.2491
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Daikin",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1242,
+          0.283,
+          0.2073,
+          0.3018
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "DCC0601",
+        "confidence": 98,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4145,
+          0.2867,
+          0.5427,
+          0.3067
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "1906227483",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7177,
+          0.2867,
+          0.9242,
+          0.3061
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Condenser fan not running, replaced motor",
+        "confidence": 83,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2226,
+          0.3388,
+          0.7911,
+          0.3661
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "no",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7944,
+          0.4636,
+          0.8492,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "CAP-3055",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0661,
+          0.4588,
+          0.2105,
+          0.4782
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "2",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4589,
+          0.4582,
+          0.4815,
+          0.4758
+        ]
+      },
+      {
+        "field_name": "part_2_number",
+        "value": "THR-T6",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0645,
+          0.4927,
+          0.1839,
+          0.517
+        ]
+      },
+      {
+        "field_name": "part_2_qty",
+        "value": "1",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4556,
+          0.4994,
+          0.4702,
+          0.517
+        ]
+      },
+      {
+        "field_name": "part_3_number",
+        "value": "PRS-HI450",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0629,
+          0.5297,
+          0.2323,
+          0.5539
+        ]
+      },
+      {
+        "field_name": "part_3_qty",
+        "value": "1",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4548,
+          0.5352,
+          0.4694,
+          0.5527
+        ]
+      }
+    ]
+  }
+}

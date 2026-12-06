@@ -1,0 +1,206 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T03",
+  "scenario": "serial_smudged",
+  "image_sha256": "a7ba9c50a14653a2aed25bc37e9c41ee9dd9198ab437cd97674d2f1ce877e833",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Gulfstream Logistics",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1242,
+          0.1036,
+          0.4169,
+          0.1303
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "7720 NW 52nd St, Doral FL",
+        "confidence": 81,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1048,
+          0.1412,
+          0.4944,
+          0.1636
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-10-10",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1113,
+          0.1855,
+          0.2831,
+          0.2048
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "D. Silva",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.633,
+          0.1836,
+          0.7371,
+          0.2024
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "2",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1766,
+          0.2315,
+          0.1992,
+          0.2491
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Lennox",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1169,
+          0.283,
+          0.2065,
+          0.3006
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "LCH120H4",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4129,
+          0.2812,
+          0.571,
+          0.3055
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": null,
+        "confidence": 0,
+        "unreadable": true,
+        "doc_id": "ticket",
+        "region": [
+          0.7234,
+          0.2842,
+          0.9331,
+          0.3042
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Leak at schrader valve, repaired + recharged",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2169,
+          0.3352,
+          0.8387,
+          0.3624
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "yes",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7339,
+          0.4636,
+          0.7887,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "refrigerant_type",
+        "value": "R-410A",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6774,
+          0.5067,
+          0.7911,
+          0.5273
+        ]
+      },
+      {
+        "field_name": "refrigerant_qty_lb",
+        "value": "2.5",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7927,
+          0.5503,
+          0.8403,
+          0.5685
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "CAP-3055",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0677,
+          0.457,
+          0.2121,
+          0.4764
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "2",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4573,
+          0.4612,
+          0.4798,
+          0.4788
+        ]
+      }
+    ]
+  }
+}

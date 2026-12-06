@@ -1,0 +1,180 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T18",
+  "scenario": "clean",
+  "image_sha256": "aa957d50eb59bd2b1a854eaf9b6ba51883d9adbb5eb4087014d6f7888cc8963a",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Sunrise Dental Group",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1258,
+          0.1115,
+          0.4258,
+          0.1352
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "415 E Sunrise Ave, Boca Raton FL",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1024,
+          0.157,
+          0.5927,
+          0.1764
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-11-01",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1145,
+          0.2024,
+          0.3113,
+          0.2176
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "R. Chen",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6354,
+          0.1982,
+          0.7435,
+          0.2152
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "1",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1806,
+          0.2436,
+          0.2008,
+          0.2576
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Daikin",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1202,
+          0.2915,
+          0.2089,
+          0.3097
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "DBH0904",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4169,
+          0.2958,
+          0.5613,
+          0.3121
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "2101188725",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7218,
+          0.2988,
+          0.925,
+          0.3139
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Condenser fan not running, replaced motor",
+        "confidence": 81,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2153,
+          0.3461,
+          0.8306,
+          0.3703
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "no",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7944,
+          0.4636,
+          0.8492,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "CPL-FAN",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0645,
+          0.4679,
+          0.1968,
+          0.4848
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "2",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4532,
+          0.4673,
+          0.4734,
+          0.4824
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card narrow">
+  <h1>Choose a demo user</h1>
+  <p class="muted">This prototype has one synthetic account per role. Picking a user is not real
+  authentication; it lets a reviewer walk the workflow from each role's point of view. The
+  server still checks every action against the role.</p>
+  <form method="post" action="/login" class="userlist">
+    {% for uid, (name, role) in USERS.items() %}
+    <button name="user_id" value="{{ uid }}" class="userbtn" aria-label="Log in as {{ name }}, {{ ROLE_LABELS[role] }}">
+      <span class="role-chip role-{{ role.value }}">{{ ROLE_LABELS[role] }}</span>
+      <b>{{ name }}</b> <span class="muted">{{ uid }}</span>
+    </button>
+    {% endfor %}
+  </form>
+</section>
+{% endblock %}

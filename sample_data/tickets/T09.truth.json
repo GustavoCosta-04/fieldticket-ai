@@ -1,0 +1,19 @@
+{
+  "ticket": "T09",
+  "scenario": "serial_not_in_registry",
+  "fields": {
+    "client_name": "Palmetto Retail Center",
+    "site_address": "88 Palmetto Way, Coral Springs FL",
+    "service_date": "2026-10-01",
+    "technician_name": "J. Okafor",
+    "labor_hours": "3",
+    "equipment_make": "Trane",
+    "equipment_model": "YHC060E3",
+    "equipment_serial": "7731Z55120",
+    "work_performed": "Quarterly PM, changed filters and belts, cleaned coils",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "CAP-4555",
+    "part_1_qty": "1"
+  }
+}

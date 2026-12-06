@@ -1,0 +1,258 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T11",
+  "scenario": "misread_part_number",
+  "image_sha256": "aac587e45af783fe6d4376163a4a4bbbea0d16b51f35add0f025edbecd244a71",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Gulfstream Logistics",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1202,
+          0.1091,
+          0.3984,
+          0.1333
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "7720 NW 52nd St, Doral FL",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1089,
+          0.1552,
+          0.521,
+          0.1758
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-11-07",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1169,
+          0.2018,
+          0.3137,
+          0.217
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "D. Silva",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6338,
+          0.1958,
+          0.7395,
+          0.2139
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "1.5",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1774,
+          0.243,
+          0.2266,
+          0.257
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Rheem",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1161,
+          0.2958,
+          0.2105,
+          0.3127
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "RKNL-B072",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4145,
+          0.297,
+          0.5919,
+          0.3133
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "W362104883",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7177,
+          0.2982,
+          0.9266,
+          0.3145
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Leak at schrader valve, repaired + recharged",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.221,
+          0.3455,
+          0.8468,
+          0.3697
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "yes",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7339,
+          0.4636,
+          0.7887,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "refrigerant_type",
+        "value": "R-410A",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6895,
+          0.5212,
+          0.8089,
+          0.537
+        ]
+      },
+      {
+        "field_name": "refrigerant_qty_lb",
+        "value": "2",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7935,
+          0.563,
+          0.8137,
+          0.5782
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "TXV-R41O",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0645,
+          0.4703,
+          0.221,
+          0.4867
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "1",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4573,
+          0.4721,
+          0.4774,
+          0.4861
+        ]
+      },
+      {
+        "field_name": "part_2_number",
+        "value": "CAP-3055",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0637,
+          0.5067,
+          0.2234,
+          0.5236
+        ]
+      },
+      {
+        "field_name": "part_2_qty",
+        "value": "2",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4524,
+          0.5091,
+          0.4726,
+          0.5242
+        ]
+      },
+      {
+        "field_name": "part_3_number",
+        "value": "CAP-4555",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0645,
+          0.5461,
+          0.2242,
+          0.563
+        ]
+      },
+      {
+        "field_name": "part_3_qty",
+        "value": "1",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4581,
+          0.5479,
+          0.4782,
+          0.5618
+        ]
+      }
+    ]
+  }
+}

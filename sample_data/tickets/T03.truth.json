@@ -1,0 +1,22 @@
+{
+  "ticket": "T03",
+  "scenario": "serial_smudged",
+  "fields": {
+    "client_name": "Gulfstream Logistics",
+    "site_address": "7720 NW 52nd St, Doral FL",
+    "service_date": "2026-10-10",
+    "technician_name": "D. Silva",
+    "labor_hours": "2",
+    "equipment_make": "Lennox",
+    "equipment_model": "LCH120H4",
+    "equipment_serial": "5923M08816",
+    "work_performed": "Leak at schrader valve, repaired + recharged",
+    "refrigerant_work": "yes",
+    "client_signature": "yes",
+    "refrigerant_type": "R-410A",
+    "refrigerant_qty_lb": "2.5",
+    "part_1_number": "CAP-3055",
+    "part_1_qty": "2"
+  },
+  "nameplate": "T03_nameplate.png"
+}

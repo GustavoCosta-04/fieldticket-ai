@@ -1,0 +1,219 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T04",
+  "scenario": "refrigerant_qty_blank",
+  "image_sha256": "be1fdaa9213b9463fb61e195ea40ce1152371034db14e1ba1619d6fc9e7f027d",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Oakridge Elementary PTO",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.121,
+          0.103,
+          0.4839,
+          0.1303
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "301 Oakridge Rd, Delray Beach FL",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.104,
+          0.1455,
+          0.5806,
+          0.1727
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-10-13",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1161,
+          0.1861,
+          0.2919,
+          0.2055
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "M. Alvarez",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6354,
+          0.1861,
+          0.7863,
+          0.2067
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "3",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.175,
+          0.2279,
+          0.1976,
+          0.2473
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Daikin",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1185,
+          0.2812,
+          0.2016,
+          0.3
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "DCC0601",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4121,
+          0.2867,
+          0.5403,
+          0.3067
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "1906227483",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7234,
+          0.2836,
+          0.9298,
+          0.303
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Short cycling, replaced high pressure switch",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2161,
+          0.3394,
+          0.8177,
+          0.3667
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "yes",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7339,
+          0.4636,
+          0.7887,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "refrigerant_type",
+        "value": "R-410A",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.679,
+          0.5073,
+          0.7927,
+          0.5279
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "PRS-LO50",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0621,
+          0.4533,
+          0.2073,
+          0.4733
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "1",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4605,
+          0.4564,
+          0.475,
+          0.4739
+        ]
+      },
+      {
+        "field_name": "part_2_number",
+        "value": "TXV-R410",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0694,
+          0.4921,
+          0.2105,
+          0.5121
+        ]
+      },
+      {
+        "field_name": "part_2_qty",
+        "value": "1",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4524,
+          0.497,
+          0.4669,
+          0.5145
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e ".[dev]"
+      # Gate tests (role, approval, audit) run on every change; a failure blocks the merge.
+      - run: pytest
+      # Offline extraction scoring must keep working (pipeline check, no API key needed).
+      - run: python scripts/evaluate_extraction.py --extractor simulated

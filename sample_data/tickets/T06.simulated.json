@@ -1,0 +1,180 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T06",
+  "scenario": "high_labor_hours",
+  "image_sha256": "b14a442785631044aec72b948612aaf812c52424a40ea90b47fae604ba461e17",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Cypress Medical Plaza",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1234,
+          0.1109,
+          0.4274,
+          0.1352
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "2600 Cypress Pkwy, Weston FL",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1008,
+          0.1545,
+          0.55,
+          0.1782
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-10-19",
+        "confidence": 98,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1089,
+          0.1988,
+          0.3056,
+          0.2139
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "R. Chen",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.633,
+          0.1964,
+          0.7411,
+          0.2133
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "10.5",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1774,
+          0.2448,
+          0.2468,
+          0.2588
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Rheem",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1242,
+          0.2964,
+          0.2185,
+          0.3133
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "RKKL-A048",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4169,
+          0.2945,
+          0.5935,
+          0.3103
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "W172208641",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7169,
+          0.2982,
+          0.9258,
+          0.3145
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Heat call, replaced igniter and cleaned flame sensor",
+        "confidence": 81,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2169,
+          0.3479,
+          0.9444,
+          0.3721
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "no",
+        "confidence": 98,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7944,
+          0.4636,
+          0.8492,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "FLM-ROD",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0653,
+          0.4709,
+          0.2056,
+          0.4873
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "2",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4605,
+          0.4721,
+          0.4806,
+          0.4873
+        ]
+      }
+    ]
+  }
+}

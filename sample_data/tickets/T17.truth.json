@@ -1,0 +1,24 @@
+{
+  "ticket": "T17",
+  "scenario": "refrigerant_qty_blank",
+  "fields": {
+    "client_name": "Palmetto Retail Center",
+    "site_address": "88 Palmetto Way, Coral Springs FL",
+    "service_date": "2026-11-25",
+    "technician_name": "J. Okafor",
+    "labor_hours": "1.5",
+    "equipment_make": "Carrier",
+    "equipment_model": "50TC-A08",
+    "equipment_serial": "1817C33092",
+    "work_performed": "Quarterly PM, changed filters and belts, cleaned coils",
+    "refrigerant_work": "yes",
+    "client_signature": "yes",
+    "refrigerant_type": "R-410A",
+    "part_1_number": "CBL-COMP",
+    "part_1_qty": "1",
+    "part_2_number": "MTR-CF14",
+    "part_2_qty": "1",
+    "part_3_number": "PRS-LO50",
+    "part_3_qty": "1"
+  }
+}

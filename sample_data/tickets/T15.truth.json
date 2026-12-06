@@ -1,0 +1,19 @@
+{
+  "ticket": "T15",
+  "scenario": "messy_handwriting",
+  "fields": {
+    "client_name": "Lakeside Self Storage",
+    "site_address": "5100 Lakeside Blvd, Lake Worth FL",
+    "service_date": "2026-11-19",
+    "technician_name": "D. Silva",
+    "labor_hours": "1.5",
+    "equipment_make": "Carrier",
+    "equipment_model": "48TC-D12",
+    "equipment_serial": "2512A90318",
+    "work_performed": "Replaced thermostat, programmed schedule with manager",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "BLT-B52",
+    "part_1_qty": "1"
+  }
+}

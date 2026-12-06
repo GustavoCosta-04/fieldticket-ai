@@ -1,0 +1,180 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T09",
+  "scenario": "serial_not_in_registry",
+  "image_sha256": "3faed24be270892d4730013475bd9375932ca7abd48d7ece2bcc0bc9c1c4072c",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Palmetto Retail Center",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1258,
+          0.1042,
+          0.45,
+          0.1236
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "88 Palmetto Way, Coral Springs FL",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1081,
+          0.1418,
+          0.596,
+          0.1679
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-10-01",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1105,
+          0.1891,
+          0.2823,
+          0.2085
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "J. Okafor",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6403,
+          0.1879,
+          0.7709,
+          0.2091
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "3",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.179,
+          0.2279,
+          0.2016,
+          0.2473
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Trane",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1218,
+          0.2867,
+          0.2056,
+          0.3042
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "YHC060E3",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4121,
+          0.2776,
+          0.5653,
+          0.3018
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "7731Z55120",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7234,
+          0.2861,
+          0.9097,
+          0.3055
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Quarterly PM, changed filters and belts, cleaned coils",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.221,
+          0.3358,
+          0.9403,
+          0.363
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "no",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7944,
+          0.4636,
+          0.8492,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "CAP-4555",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0653,
+          0.457,
+          0.2089,
+          0.4764
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "1",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4589,
+          0.4558,
+          0.4734,
+          0.4733
+        ]
+      }
+    ]
+  }
+}

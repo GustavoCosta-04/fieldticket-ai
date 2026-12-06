@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>Settings</h1>
+  <p class="muted">Only the Operations Manager can change these. Every change is written to the audit log with the old and new value.</p>
+  <table class="grid">
+    <thead><tr><th>Setting</th><th>Value</th><th></th></tr></thead>
+    <tbody>
+    {% for key, label in labels.items() %}
+    <tr><td>{{ label }}</td>
+      <td><form method="post" action="/admin/settings" class="row"><input type="hidden" name="key" value="{{ key }}"><input name="value" value="{{ settings[key] }}" size="10"><button class="btn tiny">Save</button></form></td>
+      <td class="mono small muted">{{ key }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h2>Audit log integrity</h2>
+  {% if chain_problems %}
+  <p class="flash err">Hash chain check found {{ chain_problems|length }} problem(s):</p>
+  <ul>{% for p in chain_problems %}<li class="mono small">{{ p }}</li>{% endfor %}</ul>
+  {% else %}
+  <p class="flash ok">Hash chain verified: {{ chain_count }} events, no discrepancies.</p>
+  {% endif %}
+  {% if head %}<p class="small">Chain head: event {{ head.seq }}, <span class="mono">{{ head.hash }}</span>. Record this value outside the system to detect later removal of the newest events.</p>{% endif %}
+</section>
+
+<section class="card" id="rejected">
+  <h2>Recent rejected actions</h2>
+  {% if rejected %}
+  <table class="grid">
+    <thead><tr><th>When</th><th>Who</th><th>Attempted</th><th>Why rejected</th><th>Case</th></tr></thead>
+    <tbody>
+    {% for e in rejected %}
+    <tr><td class="mono small">{{ e.timestamp[:19].replace('T',' ') }}</td><td>{{ e.actor_id }} <span class="muted small">{{ e.actor_role }}</span></td>
+      <td>{{ e.payload.attempted }}</td><td class="small">{{ e.payload.reason }}</td>
+      <td>{% if e.case_id %}<a class="mono small" href="/cases/{{ e.case_id }}">{{ e.case_id }}</a>{% endif %}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}<p class="muted">None.</p>{% endif %}
+</section>
+{% endblock %}

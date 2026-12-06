@@ -1,0 +1,21 @@
+{
+  "ticket": "T10",
+  "scenario": "clean",
+  "fields": {
+    "client_name": "Sunrise Dental Group",
+    "site_address": "415 E Sunrise Ave, Boca Raton FL",
+    "service_date": "2026-10-04",
+    "technician_name": "R. Chen",
+    "labor_hours": "2",
+    "equipment_make": "Lennox",
+    "equipment_model": "LGH092H4",
+    "equipment_serial": "5822K04417",
+    "work_performed": "Condenser fan not running, replaced motor",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "CBL-COMP",
+    "part_1_qty": "1",
+    "part_2_number": "CPL-FAN",
+    "part_2_qty": "1"
+  }
+}

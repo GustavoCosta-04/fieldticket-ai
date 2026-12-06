@@ -1,0 +1,206 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T12",
+  "scenario": "clean",
+  "image_sha256": "d94aa4ea87ffc5ed4e77f721ecd52b7223d9083bc778de11e55d816a2eb39819",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Oakridge Elementary PTO",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1234,
+          0.0994,
+          0.4863,
+          0.1267
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "301 Oakridge Rd, Delray Beach FL",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1008,
+          0.143,
+          0.5774,
+          0.1703
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-11-10",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1153,
+          0.1897,
+          0.2831,
+          0.2091
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "M. Alvarez",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6363,
+          0.1885,
+          0.7871,
+          0.2091
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "4",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1798,
+          0.2303,
+          0.2024,
+          0.2485
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Goodman",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.121,
+          0.28,
+          0.2435,
+          0.3036
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "GPC1360",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4145,
+          0.2855,
+          0.5484,
+          0.3073
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "1709448812",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7185,
+          0.2861,
+          0.921,
+          0.3055
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Short cycling, replaced high pressure switch",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2202,
+          0.3388,
+          0.8218,
+          0.3661
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "yes",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7339,
+          0.4636,
+          0.7887,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "refrigerant_type",
+        "value": "R-410A",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6774,
+          0.5042,
+          0.7911,
+          0.5248
+        ]
+      },
+      {
+        "field_name": "refrigerant_qty_lb",
+        "value": "3.25",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7944,
+          0.5503,
+          0.8645,
+          0.5697
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "RLY-24V",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0581,
+          0.4564,
+          0.1919,
+          0.4764
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "1",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4548,
+          0.4576,
+          0.4694,
+          0.4752
+        ]
+      }
+    ]
+  }
+}

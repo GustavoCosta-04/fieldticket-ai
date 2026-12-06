@@ -1,0 +1,25 @@
+{
+  "ticket": "T20",
+  "scenario": "clean",
+  "fields": {
+    "client_name": "Oakridge Elementary PTO",
+    "site_address": "301 Oakridge Rd, Delray Beach FL",
+    "service_date": "2026-11-07",
+    "technician_name": "M. Alvarez",
+    "labor_hours": "1",
+    "equipment_make": "Daikin",
+    "equipment_model": "DCC0601",
+    "equipment_serial": "1906227483",
+    "work_performed": "Short cycling, replaced high pressure switch",
+    "refrigerant_work": "yes",
+    "client_signature": "yes",
+    "refrigerant_type": "R-410A",
+    "refrigerant_qty_lb": "3.25",
+    "part_1_number": "CAP-3055",
+    "part_1_qty": "1",
+    "part_2_number": "CBL-COMP",
+    "part_2_qty": "1",
+    "part_3_number": "PRS-HI450",
+    "part_3_qty": "2"
+  }
+}

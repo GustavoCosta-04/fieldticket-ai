@@ -1,0 +1,23 @@
+{
+  "ticket": "T14",
+  "scenario": "clean",
+  "fields": {
+    "client_name": "Cypress Medical Plaza",
+    "site_address": "2600 Cypress Pkwy, Weston FL",
+    "service_date": "2026-11-16",
+    "technician_name": "R. Chen",
+    "labor_hours": "4",
+    "equipment_make": "Trane",
+    "equipment_model": "TSC090A3",
+    "equipment_serial": "20391R2WAD",
+    "work_performed": "Heat call, replaced igniter and cleaned flame sensor",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "SNS-DAT",
+    "part_1_qty": "1",
+    "part_2_number": "CAP-4555",
+    "part_2_qty": "2",
+    "part_3_number": "CON-2P40",
+    "part_3_qty": "1"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T19",
+  "scenario": "unknown_part",
+  "image_sha256": "0ba50af3b2ffd56387075323809d9740fbaf126021d9bceb738a358f03a5ab93",
+  "behavior": "normal",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Gulfstream Logistics",
+        "confidence": 90,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1218,
+          0.1006,
+          0.4145,
+          0.1273
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "7720 NW 52nd St, Doral FL",
+        "confidence": 81,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1056,
+          0.1418,
+          0.4952,
+          0.1642
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-11-04",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1097,
+          0.1891,
+          0.2855,
+          0.2085
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "D. Silva",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6395,
+          0.1836,
+          0.7435,
+          0.2024
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "2.5",
+        "confidence": 89,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.175,
+          0.2327,
+          0.2226,
+          0.2509
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "Lennox",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1226,
+          0.2867,
+          0.2121,
+          0.3042
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "LCH120H4",
+        "confidence": 98,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4177,
+          0.2776,
+          0.5758,
+          0.3018
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "5923M08816",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.721,
+          0.2812,
+          0.9306,
+          0.3012
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Leak at schrader valve, repaired + recharged",
+        "confidence": 84,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2153,
+          0.337,
+          0.8371,
+          0.3642
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "yes",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7339,
+          0.4636,
+          0.7887,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 95,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "refrigerant_type",
+        "value": "R-410A",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6798,
+          0.5073,
+          0.7935,
+          0.5279
+        ]
+      },
+      {
+        "field_name": "refrigerant_qty_lb",
+        "value": "2",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.796,
+          0.5509,
+          0.8185,
+          0.5685
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "BLT-A48",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0621,
+          0.4582,
+          0.2056,
+          0.4776
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "1",
+        "confidence": 98,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4581,
+          0.4564,
+          0.4726,
+          0.4739
+        ]
+      },
+      {
+        "field_name": "part_2_number",
+        "value": "VLV-SCH-14",
+        "confidence": 77,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0677,
+          0.4897,
+          0.2387,
+          0.5139
+        ]
+      },
+      {
+        "field_name": "part_2_qty",
+        "value": "2",
+        "confidence": 97,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4565,
+          0.497,
+          0.479,
+          0.5145
+        ]
+      }
+    ]
+  }
+}

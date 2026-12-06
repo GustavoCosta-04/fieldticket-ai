@@ -1,0 +1,21 @@
+{
+  "ticket": "T12",
+  "scenario": "clean",
+  "fields": {
+    "client_name": "Oakridge Elementary PTO",
+    "site_address": "301 Oakridge Rd, Delray Beach FL",
+    "service_date": "2026-11-10",
+    "technician_name": "M. Alvarez",
+    "labor_hours": "4",
+    "equipment_make": "Goodman",
+    "equipment_model": "GPC1360",
+    "equipment_serial": "1709448812",
+    "work_performed": "Short cycling, replaced high pressure switch",
+    "refrigerant_work": "yes",
+    "client_signature": "yes",
+    "refrigerant_type": "R-410A",
+    "refrigerant_qty_lb": "3.25",
+    "part_1_number": "RLY-24V",
+    "part_1_qty": "1"
+  }
+}

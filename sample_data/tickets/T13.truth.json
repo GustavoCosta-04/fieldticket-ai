@@ -1,0 +1,22 @@
+{
+  "ticket": "T13",
+  "scenario": "warranty_in_window",
+  "fields": {
+    "client_name": "Marina Grill & Bar",
+    "site_address": "9 Marina Dr, Pompano Beach FL",
+    "service_date": "2026-11-13",
+    "technician_name": "J. Okafor",
+    "labor_hours": "1.5",
+    "equipment_make": "Rheem",
+    "equipment_model": "RKNL-B072",
+    "equipment_serial": "W362104883",
+    "work_performed": "Unit tripping breaker, replaced contactor",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "BLT-B52",
+    "part_1_qty": "1",
+    "part_2_number": "FLM-ROD",
+    "part_2_qty": "1"
+  },
+  "nameplate": "T13_nameplate.png"
+}

@@ -1,0 +1,19 @@
+{
+  "ticket": "T06",
+  "scenario": "high_labor_hours",
+  "fields": {
+    "client_name": "Cypress Medical Plaza",
+    "site_address": "2600 Cypress Pkwy, Weston FL",
+    "service_date": "2026-10-19",
+    "technician_name": "R. Chen",
+    "labor_hours": "10.5",
+    "equipment_make": "Rheem",
+    "equipment_model": "RKKL-A048",
+    "equipment_serial": "W172208641",
+    "work_performed": "Heat call, replaced igniter and cleaned flame sensor",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "FLM-ROD",
+    "part_1_qty": "2"
+  }
+}

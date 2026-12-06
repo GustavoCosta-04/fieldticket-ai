@@ -1,0 +1,206 @@
+{
+  "note": "SIMULATED model output for the offline demo. Not produced by an AI model.",
+  "ticket": "T07",
+  "scenario": "provider_timeout",
+  "image_sha256": "c9e6a2fbfdfd36325b46e4c137e50c5cc309d76659b0ddd8cb8d7de21913c78f",
+  "behavior": "timeout",
+  "output": {
+    "fields": [
+      {
+        "field_name": "client_name",
+        "value": "Lakeside Self Storage",
+        "confidence": 96,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1185,
+          0.1139,
+          0.4137,
+          0.1382
+        ]
+      },
+      {
+        "field_name": "site_address",
+        "value": "5100 Lakeside Blvd, Lake Worth FL",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1065,
+          0.1558,
+          0.6137,
+          0.1764
+        ]
+      },
+      {
+        "field_name": "service_date",
+        "value": "2026-10-22",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1121,
+          0.2024,
+          0.3089,
+          0.2176
+        ]
+      },
+      {
+        "field_name": "technician_name",
+        "value": "D. Silva",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.6338,
+          0.1958,
+          0.7395,
+          0.2139
+        ]
+      },
+      {
+        "field_name": "labor_hours",
+        "value": "1.5",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1758,
+          0.2406,
+          0.225,
+          0.2545
+        ]
+      },
+      {
+        "field_name": "equipment_make",
+        "value": "York",
+        "confidence": 94,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.1234,
+          0.2952,
+          0.1871,
+          0.3127
+        ]
+      },
+      {
+        "field_name": "equipment_model",
+        "value": "ZF078N15",
+        "confidence": 92,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4121,
+          0.2945,
+          0.5734,
+          0.3103
+        ]
+      },
+      {
+        "field_name": "equipment_serial",
+        "value": "N1G6043201",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.721,
+          0.2952,
+          0.925,
+          0.3133
+        ]
+      },
+      {
+        "field_name": "work_performed",
+        "value": "Replaced thermostat, programmed schedule with manager",
+        "confidence": 82,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2177,
+          0.3503,
+          1.0,
+          0.3745
+        ]
+      },
+      {
+        "field_name": "refrigerant_work",
+        "value": "no",
+        "confidence": 87,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.7944,
+          0.4636,
+          0.8492,
+          0.4921
+        ]
+      },
+      {
+        "field_name": "client_signature",
+        "value": "yes",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.2419,
+          0.6606,
+          0.7258,
+          0.697
+        ]
+      },
+      {
+        "field_name": "part_1_number",
+        "value": "MTR-CF14",
+        "confidence": 86,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0669,
+          0.4685,
+          0.225,
+          0.4848
+        ]
+      },
+      {
+        "field_name": "part_1_qty",
+        "value": "2",
+        "confidence": 91,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4589,
+          0.4703,
+          0.479,
+          0.4855
+        ]
+      },
+      {
+        "field_name": "part_2_number",
+        "value": "FLT-1620",
+        "confidence": 93,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.0669,
+          0.5073,
+          0.2169,
+          0.523
+        ]
+      },
+      {
+        "field_name": "part_2_qty",
+        "value": "1",
+        "confidence": 88,
+        "unreadable": false,
+        "doc_id": "ticket",
+        "region": [
+          0.4565,
+          0.5073,
+          0.4766,
+          0.5212
+        ]
+      }
+    ]
+  }
+}

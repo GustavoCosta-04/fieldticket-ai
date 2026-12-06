@@ -1,0 +1,21 @@
+{
+  "ticket": "T07",
+  "scenario": "provider_timeout",
+  "fields": {
+    "client_name": "Lakeside Self Storage",
+    "site_address": "5100 Lakeside Blvd, Lake Worth FL",
+    "service_date": "2026-10-22",
+    "technician_name": "D. Silva",
+    "labor_hours": "1.5",
+    "equipment_make": "York",
+    "equipment_model": "ZF078N15",
+    "equipment_serial": "N1G6043201",
+    "work_performed": "Replaced thermostat, programmed schedule with manager",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "MTR-CF14",
+    "part_1_qty": "2",
+    "part_2_number": "FLT-1620",
+    "part_2_qty": "1"
+  }
+}

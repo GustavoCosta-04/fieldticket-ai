@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets: never commit keys or credentials
+.env
+.env.*
+!.env.example
+
+# Real or unredacted data must never enter the repository (see docs/DATA_SOURCES.md)
+data/private/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local runtime state and tool config
+var/
+.claude/

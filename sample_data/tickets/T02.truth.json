@@ -1,0 +1,24 @@
+{
+  "ticket": "T02",
+  "scenario": "warranty_in_window",
+  "fields": {
+    "client_name": "Sunrise Dental Group",
+    "site_address": "415 E Sunrise Ave, Boca Raton FL",
+    "service_date": "2026-10-07",
+    "technician_name": "R. Chen",
+    "labor_hours": "1.5",
+    "equipment_make": "Daikin",
+    "equipment_model": "DCC0601",
+    "equipment_serial": "1906227483",
+    "work_performed": "Condenser fan not running, replaced motor",
+    "refrigerant_work": "no",
+    "client_signature": "yes",
+    "part_1_number": "CAP-3055",
+    "part_1_qty": "2",
+    "part_2_number": "THR-T6",
+    "part_2_qty": "1",
+    "part_3_number": "PRS-HI450",
+    "part_3_qty": "1"
+  },
+  "nameplate": "T02_nameplate.png"
+}

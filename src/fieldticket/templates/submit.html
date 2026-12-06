@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card narrow">
+  <h1>Submit a service ticket</h1>
+  <form method="post" action="/submit" enctype="multipart/form-data" class="stack">
+    <label>Work order number <input name="work_order_no" placeholder="filled in automatically for samples"></label>
+    <label>Client site <input name="client_site_id" placeholder="site-synthetic"></label>
+
+    <fieldset>
+      <legend>Ticket images</legend>
+      <label>Use a synthetic sample ticket
+        <select name="sample">
+          <option value="">(none, I will upload photos)</option>
+          {% for s in samples %}<option value="{{ s.id }}">{{ s.id }} - {{ s.scenario }}</option>{% endfor %}
+        </select>
+      </label>
+      <p class="muted small">Or upload your own (PNG or JPEG, up to 5 MB). Use synthetic or authorized images only.
+      {% if extractor_name == 'simulated' %}The offline extractor only knows the samples, so an uploaded photo goes straight to manual entry.{% endif %}</p>
+      <label>Ticket photo <input type="file" name="ticket" accept="image/png,image/jpeg"></label>
+      <label>Nameplate photo (optional) <input type="file" name="nameplate" accept="image/png,image/jpeg"></label>
+    </fieldset>
+    <button class="btn primary">Submit ticket</button>
+  </form>
+</section>
+{% endblock %}
