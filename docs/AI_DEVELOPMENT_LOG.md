@@ -104,6 +104,11 @@ the tests, an extraction evaluation script, a scripted UI walkthrough, and the d
 - **Bad code generated and caught in review:** a garbled `raise` line in `invoicing.py`, a
   placeholder line in a release-token test, and a shell command that waited on input and hung.
   All were corrected before running.
+- **A flaky test, found by GitHub CI after the first push.** A generated tamper test set the first
+  character of a stored hash to "f". When the hash already started with "f" (1 run in 16),
+  nothing changed and the test failed. It now really simulates the attack its description
+  claims: edit an event, correctly recompute its hashes, and check that the next link still
+  breaks. Afterwards the full suite was run 15 times in a row, and every run passed.
 - **UI issues found while walking through the app in a browser:** login buttons had no
   accessible name; after a dispute the client was sent to a page they are no longer allowed to
   see; the "not ready" message listed every unreviewed field separately.
