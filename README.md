@@ -78,7 +78,7 @@ else is rejected and written to the audit log. The diagram below is generated fr
 Requires **Python 3.11+**.
 
 ```bash
-git clone https://github.com/<your-account>/fieldticket-ai.git
+git clone https://github.com/GustavoCosta-04/fieldticket-ai.git
 cd fieldticket-ai
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
